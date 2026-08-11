@@ -1,5 +1,4 @@
 import Link from "next/link";
-import SafeImage from "@/components/SafeImage";
 
 export default function AboutPage() {
   return (
@@ -24,15 +23,10 @@ export default function AboutPage() {
         <div className="flex justify-center">
           <div className="w-48 h-48 rounded-2xl overflow-hidden border-4 border-milk-300 dark:border-milk-700 bg-milk-200 dark:bg-milk-800">
             <img 
-              src="/images/couple.png" 
-              alt="一家三口"
-              className="w-full h-full object-cover"
-              onError={(e) => {
-                const target = e.target as HTMLImageElement;
-                target.style.display = 'none';
-                target.parentElement!.innerHTML = '<div class="w-full h-full flex items-center justify-center text-6xl">👨‍👩‍👧</div>';
-              }}
-            />
+  src="/images/couple.png" 
+  alt="一家三口"
+  className="w-full h-full object-cover"
+/>
           </div>
         </div>
 
