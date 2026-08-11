@@ -1,0 +1,136 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    font-family: "Microsoft JhengHei", "PingFang TC", "Noto Sans TC", sans-serif;
+    font-size: 14px;
+  }
+
+  body {
+    @apply bg-milk-100 text-milk-800 dark:bg-milk-950 dark:text-milk-300;
+    transition: background-color 0.3s ease, color 0.3s ease;
+  }
+
+  /* 木紋背景效果 */
+  .wood-bg {
+    background-image: 
+      repeating-linear-gradient(
+        90deg,
+        transparent,
+        transparent 2px,
+        rgba(139, 105, 20, 0.03) 2px,
+        rgba(139, 105, 20, 0.03) 4px
+      ),
+      repeating-linear-gradient(
+        0deg,
+        transparent,
+        transparent 20px,
+        rgba(139, 105, 20, 0.02) 20px,
+        rgba(139, 105, 20, 0.02) 21px
+      );
+  }
+
+  .dark .wood-bg {
+    background-image: 
+      repeating-linear-gradient(
+        90deg,
+        transparent,
+        transparent 2px,
+        rgba(200, 149, 108, 0.03) 2px,
+        rgba(200, 149, 108, 0.03) 4px
+      ),
+      repeating-linear-gradient(
+        0deg,
+        transparent,
+        transparent 20px,
+        rgba(200, 149, 108, 0.02) 20px,
+        rgba(200, 149, 108, 0.02) 21px
+      );
+  }
+
+  /* 文章內容樣式 */
+  .post-content h1 {
+    @apply text-2xl font-bold mb-4 mt-6 text-milk-900 dark:text-milk-100;
+  }
+
+  .post-content h2 {
+    @apply text-xl font-bold mb-3 mt-5 text-milk-800 dark:text-milk-200;
+  }
+
+  .post-content h3 {
+    @apply text-lg font-bold mb-2 mt-4 text-milk-700 dark:text-milk-300;
+  }
+
+  .post-content p {
+    @apply mb-4 leading-relaxed;
+  }
+
+  .post-content ul, .post-content ol {
+    @apply mb-4 pl-6;
+  }
+
+  .post-content ul {
+    @apply list-disc;
+  }
+
+  .post-content ol {
+    @apply list-decimal;
+  }
+
+  .post-content li {
+    @apply mb-1;
+  }
+
+  .post-content blockquote {
+    @apply border-l-4 border-milk-500 pl-4 italic my-4 text-milk-600 dark:text-milk-400;
+  }
+
+  .post-content img {
+    @apply rounded-lg my-4 max-w-full h-auto;
+  }
+
+  .post-content a {
+    @apply text-milk-600 hover:text-milk-500 underline;
+  }
+
+  .post-content code {
+    @apply bg-milk-200 dark:bg-milk-800 px-1 py-0.5 rounded text-sm;
+  }
+
+  .post-content pre {
+    @apply bg-milk-200 dark:bg-milk-800 p-4 rounded-lg overflow-x-auto my-4;
+  }
+
+  .post-content pre code {
+    @apply bg-transparent p-0;
+  }
+
+  /* 捲軸樣式 */
+  ::-webkit-scrollbar {
+    width: 8px;
+  }
+
+  ::-webkit-scrollbar-track {
+    @apply bg-milk-200 dark:bg-milk-900;
+  }
+
+  ::-webkit-scrollbar-thumb {
+    @apply bg-milk-400 dark:bg-milk-700 rounded-full;
+  }
+
+  ::-webkit-scrollbar-thumb:hover {
+    @apply bg-milk-500 dark:bg-milk-600;
+  }
+}
+
+@layer components {
+  .btn-milk {
+    @apply px-4 py-2 rounded-lg bg-milk-500 text-white hover:bg-milk-600 transition-colors;
+  }
+
+  .card-milk {
+    @apply bg-milk-50 dark:bg-milk-900 border border-milk-200 dark:border-milk-800 rounded-xl;
+  }
+}
